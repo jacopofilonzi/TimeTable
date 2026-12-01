@@ -10,7 +10,7 @@ use crate::{
     universities::DateRange,
 };
 
-const URL: &str = "https://unifare.unicam.it/controller/ajaxController.php";
+const URL: &str = "https://unifare.unicam.it/UNIFARE/controller/ajaxController.php";
 
 pub async fn fetch(
     http: &reqwest::Client,

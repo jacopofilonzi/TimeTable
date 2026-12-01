@@ -11,7 +11,7 @@
 //!   `value="0"` is a placeholder and is skipped.
 //! - **Years**: not fetched; hard-coded in [`wizard`], copied from `<select id="selectAnno">` on the same
 //!   page: `1`–`5`, plus `0` = all years.
-//! - **Lessons** ([`lessons`]): JSON from `https://unifare.unicam.it/controller/ajaxController.php`
+//! - **Lessons** ([`lessons`]): JSON from `https://unifare.unicam.it/UNIFARE/controller/ajaxController.php`
 //!   with `filename=../didattica/controller/orari.php`, `class=OrariController`,
 //!   `method=getDateLezioniByPercorsoCalendar`, `parametri[]=<course_id>`, `parametri[]=false`,
 //!   `parametri[]=<year>`, `start`/`end` (RFC 3339, `end` exclusive). Returns
